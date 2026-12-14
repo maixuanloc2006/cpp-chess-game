@@ -1,0 +1,55 @@
+Chess Game - User Instructions
+==============================
+
+How to Use the Program:
+------------------------
+1. Launch the application by running the program (main.cpp or the compiled binary).
+2. A chess board window will open with an 8x8 grid and standard piece placement.
+3. The game is for two players. White always starts first.
+4. The player's turn will be shown on the right side of the window
+5. Click on a piece to select it. Selected piece will be highlighted with blue.
+Valid moves will be highlighted with green.
+6. Click on a green highlighted square to move the piece. The turn will switch after a valid move.
+7. The game ends when a King of a player is captured.
+8. To restart the game, click on the "Restart" button on the right.
+9. To quit the game, click on the "Quit" button on the right.
+
+Game Rules:
+-----------
+- The goal is to capture the opponent's King.
+- No check or checkmate logic is implemented.
+- No special moves (castling, en passant, pawn promotion) are implemented.
+- The team that capture the opponent's king will win and game over.
+
+- Pawn: moves 1 square forward (2 on first move), captures diagonally.
+- Knight: moves in an “L” shape (2+1 squares), can jump over other pieces.
+- Rook: moves any number of squares vertically or horizontally until blocked.
+- Bishop: moves diagonally as far as possible until blocked.
+- Queen: combines Rook and Bishop movements. Can move horizontally, vertically, and diagonally
+- King: moves 1 square in any direction.
+
+
+Implemented Functionalities:
+----------------------------
+- Graphical user interface using mainwindow.hh and mainwindow.cpp files.
+- Chessboard with pieces arranged in the standard starting position as in Plussa.
+- Piece selection and valid moves highlighting.
+- Implemented update status of the game function.
+- Implemented "Quit" and "Restart" buttons.
+- Implemented pieces movements to get allowed moves:
+  * Pawn: moves forward 1 square (2 squares on first move), captures diagonally.
+  * Knight: L-shaped moves (2+1), can jump over pieces.
+  * Rook: horizontal and vertical moves (until blocked).
+  * Bishop: diagonal moves (until blocked).
+  * Queen: combines Rook and Bishop movements.
+  * King: moves 1 square in any direction.
+- Turn management between white and black.
+- Game ends when a King is captured.
+
+Limitations:
+------------
+- No undo, no draw conditions.
+- No win condition beyond capturing the King.
+- No checkmate
+- No score count
+- No special moves
